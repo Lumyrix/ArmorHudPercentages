@@ -46,3 +46,4 @@ build/
 .gitattributes
 changelog.md
 settings.gradle.bak-buildsplit
+a.zip
